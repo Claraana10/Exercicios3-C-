@@ -1,0 +1,33 @@
+
+namespace estudocsharp2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("## EXERCÍCIO | MÊS POR EXTENSO ##\n");
+
+           
+            string[] meses = { 
+                "Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", 
+                "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro" 
+            };
+
+           
+            Console.WriteLine("Informe um número de 1 a 12 para o mês:");
+            int numero = Convert.ToInt32(Console.ReadLine());
+
+            
+            if (numero >= 1 && numero <= 12)
+            {
+                Console.WriteLine($"\nO mês é: {meses[numero - 1]}");
+            }
+            else
+            {
+                Console.WriteLine("\nNúmero inválido. Informe um valor entre 1 e 12.");
+            }
+
+            Console.WriteLine("\nFim do programa.");
+        }
+    }
+}

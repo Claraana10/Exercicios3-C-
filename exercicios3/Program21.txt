@@ -1,0 +1,30 @@
+
+namespace estudocsharp2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("## EXERCÍCIO | DIA DA SEMANA POR EXTENSO ##\n");
+
+          
+            string[] dias = { "Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado" };
+
+           
+            Console.WriteLine("Informe um número de 0 a 6 para o dia da semana:");
+            int numero = Convert.ToInt32(Console.ReadLine());
+
+         
+            if (numero >= 0 && numero <= 6)
+            {
+                Console.WriteLine($"\nO dia da semana é: {dias[numero]}");
+            }
+            else
+            {
+                Console.WriteLine("\nNúmero inválido. Informe um valor entre 0 e 6.");
+            }
+
+            Console.WriteLine("\nFim do programa.");
+        }
+    }
+}

@@ -1,0 +1,49 @@
+
+namespace estudocsharp2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("## EXERCÍCIO | VERIFICAR SE TODOS OS ALUNOS PASSARAM ##\n");
+
+            
+            Console.WriteLine("Quantos alunos há na turma?");
+            int quantidade = Convert.ToInt32(Console.ReadLine());
+
+            
+            List<double> medias = new List<double>();
+
+           
+            for (int i = 0; i < quantidade; i++)
+            {
+                Console.Write($"Informe a média do aluno {i + 1}: ");
+                double media = Convert.ToDouble(Console.ReadLine());
+                medias.Add(media);
+            }
+
+            
+            bool todosPassaram = true;
+            foreach (double media in medias)
+            {
+                if (media < 6.0)
+                {
+                    todosPassaram = false;
+                    break;
+                }
+            }
+
+           
+            if (todosPassaram)
+            {
+                Console.WriteLine("\nTodos os alunos passaram!");
+            }
+            else
+            {
+                Console.WriteLine("\nNem todos os alunos passaram.");
+            }
+
+            Console.WriteLine("\nFim do programa.");
+        }
+    }
+}

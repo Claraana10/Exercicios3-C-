@@ -1,0 +1,38 @@
+
+namespace estudocsharp2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("## EXERCÍCIO | LISTA DE INGRESSOS ##\n");
+
+            
+            Console.WriteLine("Quantos ingressos deseja gerar?");
+            int quantidade = Convert.ToInt32(Console.ReadLine());
+
+           
+            Console.WriteLine("Digite a sigla para os ingressos:");
+            string sigla = Console.ReadLine();
+
+           
+            List<string> ingressos = new List<string>();
+
+            
+            for (int i = 1; i <= quantidade; i++)
+            {
+                string codigo = $"{sigla}-{i:D3}"; // ex: ABC-001, ABC-002
+                ingressos.Add(codigo);
+            }
+
+            
+            Console.WriteLine("\nIngressos gerados:");
+            foreach (string ingresso in ingressos)
+            {
+                Console.WriteLine(ingresso);
+            }
+
+            Console.WriteLine("\nFim do programa.");
+        }
+    }
+}

@@ -1,0 +1,58 @@
+
+namespace estudocsharp2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("## EXERCÍCIO | GERENCIAMENTO DE DOAÇÕES ##\n");
+
+           
+            Console.Write("Informe o nome do projeto de caridade: ");
+            string projeto = Console.ReadLine();
+
+            
+            Console.Write("Quantas doações o projeto recebeu? ");
+            int quantidade = Convert.ToInt32(Console.ReadLine());
+
+            
+            Console.Write("Informe a meta do projeto: ");
+            double meta = Convert.ToDouble(Console.ReadLine());
+
+            
+            List<double> doacoes = new List<double>();
+
+           
+            for (int i = 0; i < quantidade; i++)
+            {
+                Console.Write($"Informe o valor da doação {i + 1}: ");
+                double valor = Convert.ToDouble(Console.ReadLine());
+                doacoes.Add(valor);
+            }
+
+           
+            double totalArrecadado = 0;
+            double maiorDoacao = 0;
+
+            foreach (double valor in doacoes)
+            {
+                totalArrecadado += valor;
+                if (valor > maiorDoacao)
+                {
+                    maiorDoacao = valor;
+                }
+            }
+
+
+            bool metaAtingida = totalArrecadado >= meta;
+
+          
+            Console.WriteLine($"\nProjeto: {projeto}");
+            Console.WriteLine($"Total arrecadado: {totalArrecadado:F2}");
+            Console.WriteLine($"Maior doação: {maiorDoacao:F2}");
+            Console.WriteLine(metaAtingida ? "Meta atingida!" : "Meta não atingida.");
+
+            Console.WriteLine("\nFim do programa.");
+        }
+    }
+}

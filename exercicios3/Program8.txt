@@ -1,0 +1,35 @@
+
+namespace estudocsharp2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("## EXERCÍCIO | LISTA DE NÚMEROS ALEATÓRIOS ##\n");
+
+            
+            Console.WriteLine("Quantos números aleatórios você deseja gerar?");
+            int quantidade = Convert.ToInt32(Console.ReadLine());
+
+            
+            List<int> numeros = new List<int>();
+            Random rnd = new Random();
+
+            
+            for (int i = 0; i < quantidade; i++)
+            {
+                int num = rnd.Next(0, 101); // 0 até 100, inclusive
+                numeros.Add(num);
+            }
+
+            
+            Console.WriteLine("\nNúmeros aleatórios gerados:");
+            foreach (int n in numeros)
+            {
+                Console.WriteLine(n);
+            }
+
+            Console.WriteLine("\nFim do programa.");
+        }
+    }
+}

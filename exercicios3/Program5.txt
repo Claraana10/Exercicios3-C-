@@ -1,0 +1,33 @@
+namespace estudocsharp2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("## EXERCÍCIO | TABUADA COM LISTA ##\n");
+
+          
+            Console.WriteLine("Informe o número para calcular a tabuada:");
+            int numero = Convert.ToInt32(Console.ReadLine());
+
+            
+            List<int> tabuada = new List<int>();
+
+        
+            for (int i = 0; i <= 10; i++)
+            {
+                int resultado = numero * i;
+                tabuada.Add(resultado); // adiciona resultado na lista
+            }
+
+            
+            Console.WriteLine($"\nTabuada do {numero}:");
+            for (int i = 0; i <= 10; i++)
+            {
+                Console.WriteLine($"{numero} x {i} = {tabuada[i]}");
+            }
+
+            Console.WriteLine("\nFim do programa.");
+        }
+    }
+}

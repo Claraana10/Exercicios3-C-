@@ -1,0 +1,32 @@
+
+namespace estudocsharp2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("## EXERCÍCIO | FRASE EM LISTA DE CARACTERES ##\n");
+
+            Console.WriteLine("Digite uma frase:");
+            string frase = Console.ReadLine();
+
+            
+            List<char> caracteres = new List<char>();
+
+            
+            foreach (char c in frase)
+            {
+                caracteres.Add(c);
+            }
+
+           
+            Console.WriteLine("\nCaracteres da frase:");
+            foreach (char c in caracteres)
+            {
+                Console.WriteLine(c);
+            }
+
+            Console.WriteLine("\nFim do programa.");
+        }
+    }
+}

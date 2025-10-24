@@ -1,0 +1,41 @@
+
+namespace estudocsharp2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("## EXERCÍCIO | MENOR NOTA ##\n");
+
+            
+            Console.WriteLine("Quantas notas deseja informar?");
+            int quantidade = Convert.ToInt32(Console.ReadLine());
+
+            
+            List<double> notas = new List<double>();
+
+            
+            for (int i = 0; i < quantidade; i++)
+            {
+                Console.Write($"Informe a nota {i + 1}: ");
+                double nota = Convert.ToDouble(Console.ReadLine());
+                notas.Add(nota);
+            }
+
+            
+            double menorNota = notas[0];
+            foreach (double nota in notas)
+            {
+                if (nota < menorNota)
+                {
+                    menorNota = nota;
+                }
+            }
+
+            
+            Console.WriteLine($"\nA menor nota é: {menorNota:F2}");
+
+            Console.WriteLine("\nFim do programa.");
+        }
+    }
+}

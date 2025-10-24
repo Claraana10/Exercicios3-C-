@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "sharpLista", "sharpLista.csproj", "{B9255BB9-DC1D-4DEC-67FE-0C0C6B3BAEEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9255BB9-DC1D-4DEC-67FE-0C0C6B3BAEEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9255BB9-DC1D-4DEC-67FE-0C0C6B3BAEEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9255BB9-DC1D-4DEC-67FE-0C0C6B3BAEEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9255BB9-DC1D-4DEC-67FE-0C0C6B3BAEEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {34B990A6-194C-4EC6-8200-AA2A77ECF326}
+	EndGlobalSection
+EndGlobal
